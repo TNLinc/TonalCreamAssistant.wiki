@@ -5,6 +5,8 @@
 
 :cloud: [[Backend|Backend]] - page for backend components description
 
+:cloud: [[Cloud providers short overview|Cloud providers]] - page for cloud providers description
+
 :camera: [[CV algorithms|CV algorithms]] - brief description used CV algorithms
 
 :books: [[DB diagram|DB diagram]] - database ER diagrams
