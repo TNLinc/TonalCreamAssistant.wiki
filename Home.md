@@ -3,13 +3,16 @@
 
 ---
 
-For people who want to buy a cosmetic, there is a problem in tone selection.
+* [[README|README]] - brief description of the project
 
-![](https://github.com/TNLinc/TonalCreamAssistant/blob/f47431bb58814ccb8243e0cbd2970978ebcd5c76/docs/tonals.svg)
+* [[Project architecture|Project architecture]] - component diagrams
 
-In addition to this, different suppliers have different names of color tones.
+* [[Backend|Backend]] - page for backend components description
 
----
+* [[DB diagram|DB diagram]] - database ER diagrams
 
-**TonalCreamAssistant** - the system which helps people to choose the right
-color tone for them using photos.
+* [[API|API]] - markdown swagger-like API description
+
+* [[CV algorithms|CV algorithms]] - brief description used CV algorithms
+
+* [[Design|Design]] - frontend app design description
