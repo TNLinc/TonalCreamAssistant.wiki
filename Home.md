@@ -3,7 +3,7 @@
 
 :man_technologist: [[API|API]] - markdown swagger-like API description
 
-:cloud: [[Backend|Backend]] - page for backend components description
+:abacus: [[Backend|Backend]] - page for backend components description
 
 :cloud: [[Cloud providers|Cloud providers short overview]] - page for cloud providers description
 
