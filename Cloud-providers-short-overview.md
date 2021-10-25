@@ -8,7 +8,7 @@ To setup our project within the cloud infrastructure the following providers wer
 | Yandex Cloud     | Yandex Cloud is a Russian provider, so data center location does not limit local laws. Also Yandex offers much cheaper solutions in comparison to other providers.  | The set of services is not that big but suitable for most solutions. There aren't that much possibilities in avalaibility and scaling compared to other providers. | Yandex cloud offers usage limits for set of its services every month.
  
 # Decision
-### For tesing and setting up initial service we have chossen an AWS platform, as it is offering long frie tier period and great amount of services. However Yandex Cloud is a good alternative, due to its cost.
+For tesing and setting up initial service we have chossen an AWS platform, as it is offering long frie tier period and great amount of services. However Yandex Cloud is a good alternative, due to its cost.
 
 # Global Cloud Providers
 ![Providers](https://www.avenga.com/wp-content/uploads/2021/05/Avenga-magazine-Cloud-service-providers-comparison.png) 
