@@ -1,6 +1,5 @@
 
-# TonalCreamAssistant
-
+# Table of contents
 
 * [[README|README]] - brief description of the project
 
