@@ -5,7 +5,7 @@
 
 :cloud: [[Backend|Backend]] - page for backend components description
 
-:cloud: [[Cloud providers short overview|Cloud providers]] - page for cloud providers description
+:cloud: [[Cloud providers|Cloud providers short overview]] - page for cloud providers description
 
 :camera: [[CV algorithms|CV algorithms]] - brief description used CV algorithms
 
