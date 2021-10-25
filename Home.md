@@ -1,16 +1,16 @@
 
 # Table of contents
 
-* [[API|API]] - markdown swagger-like API description
+:man_technologist: [[API|API]] - markdown swagger-like API description
 
-* [[Backend|Backend]] - page for backend components description
+:cloud: [[Backend|Backend]] - page for backend components description
 
-* [[CV algorithms|CV algorithms]] - brief description used CV algorithms
+:camera: [[CV algorithms|CV algorithms]] - brief description used CV algorithms
 
-* [[DB diagram|DB diagram]] - database ER diagrams
+:books: [[DB diagram|DB diagram]] - database ER diagrams
 
-* [[Design|Design]] - frontend app design description
+:art: [[Design|Design]] - frontend app design description
 
-* [[Project architecture|Project architecture]] - component diagrams
+:triangular_ruler: [[Project architecture|Project architecture]] - component diagrams
 
-* [[README|README]] - brief description of the project
+:heart: [[README|README]] - brief description of the project
