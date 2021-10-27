@@ -5,6 +5,8 @@ face mask recognition. We want to remove eyes and hairs from skin tone recogniti
 
 For face mask recognition were used [mediapipe](https://google.github.io/mediapipe/solutions/face_mesh) library.
 
+For face mask configuration as shape used ideas from [this](https://overcoder.net/q/1357159/маска-для-лица-в-opencv) answer.
+
 ## Photo face recognition using opencv
 
 Use Haar cascades for face detection (opencv/build/etc/haarcascades) 
