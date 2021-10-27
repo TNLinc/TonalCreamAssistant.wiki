@@ -3,6 +3,8 @@
 We used material from [this](https://www.pyimagesearch.com/2017/04/10/detect-eyes-nose-lips-jaw-dlib-opencv-python/) article to create new
 face mask recognition. We want to remove eyes and hairs from skin tone recognition.
 
+For face mask recognition were used [mediapipe](https://google.github.io/mediapipe/solutions/face_mesh) library.
+
 ## Photo face recognition using opencv
 
 Use Haar cascades for face detection (opencv/build/etc/haarcascades) 
