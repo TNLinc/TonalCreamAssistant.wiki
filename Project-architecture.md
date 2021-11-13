@@ -1,3 +1,8 @@
+# Better readability and Redis 
+
+Decided to replace all Logstash_n by one Logstash (for readability), add Redis for Auth service and interfaces for db and services
+![](https://github.com/TNLinc/TonalCreamAssistant/blob/97b007b7a15016995ddb27236da7813a87744be4/docs/backend/architecture/architecture.svg)
+
 # Add logs and CRM
 We decided to use ELK stack for log aggregation.
 Also, we added new services:
